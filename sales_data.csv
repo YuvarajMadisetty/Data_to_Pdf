@@ -1,0 +1,31 @@
+Product,Category,Brand,Quantity,Unit Price,Discount %,GST %,Net Price,Warehouse,Month,Region,Salesperson
+Laptop,Electronics,Dell,5,55000,10,18,53190,W1,Jan,South,Rahul
+Mouse,Accessories,Logitech,20,500,5,18,559,W2,Jan,North,Amit
+Keyboard,Accessories,HP,15,1500,8,18,1633,W1,Feb,East,Sneha
+Monitor,Electronics,Samsung,7,12000,12,18,12403,W3,Feb,West,Anita
+Printer,Electronics,Canon,4,18000,10,18,19116,W2,Mar,South,Vikram
+Scanner,Electronics,Epson,3,22000,10,18,23364,W1,Mar,North,Neha
+Webcam,Accessories,Logitech,10,2500,5,18,2793,W3,Apr,East,Rahul
+Headphones,Accessories,Boat,18,2000,7,18,2116,W2,Apr,West,Amit
+Speakers,Accessories,JBL,6,3500,6,18,3652,W1,May,South,Sneha
+Hard Drive,Storage,Seagate,9,6500,10,18,6903,W3,May,North,Anita
+USB Drive,Storage,Sandisk,30,800,5,18,894,W2,Jun,East,Vikram
+Graphics Card,Electronics,Nvidia,2,45000,8,18,47736,W1,Jun,West,Neha
+RAM 8GB,Components,Corsair,12,3200,6,18,3395,W3,Jul,South,Rahul
+RAM 16GB,Components,GSkill,8,6000,6,18,6377,W2,Jul,North,Amit
+SSD 256GB,Storage,WD,10,4200,7,18,4404,W1,Aug,East,Sneha
+SSD 512GB,Storage,WD,7,7800,7,18,8184,W3,Aug,West,Anita
+SSD 1TB,Storage,Kingston,4,13500,8,18,14487,W2,Sep,South,Vikram
+Power Bank,Accessories,Mi,14,1800,5,18,2014,W1,Sep,North,Neha
+Router,Networking,TP-Link,6,4200,6,18,4413,W3,Oct,East,Rahul
+Modem,Networking,D-Link,5,3800,6,18,3996,W2,Oct,West,Amit
+HDMI Cable,Accessories,Belkin,20,450,5,18,503,W1,Nov,South,Sneha
+VGA Cable,Accessories,Generic,10,350,5,18,391,W3,Nov,North,Anita
+Laptop Stand,Accessories,Portronics,11,1200,5,18,1345,W2,Dec,East,Vikram
+Cooling Pad,Accessories,CoolerMaster,9,1600,6,18,1688,W1,Dec,West,Neha
+Tablet,Electronics,Samsung,6,28000,10,18,29376,W3,Jan,South,Rahul
+Smartphone,Electronics,OnePlus,8,35000,8,18,37044,W2,Feb,North,Amit
+Smartwatch,Wearables,Apple,12,9000,5,18,10071,W1,Mar,East,Sneha
+Fitness Band,Wearables,Mi,15,3500,5,18,3917,W3,Apr,West,Anita
+Projector,Electronics,BenQ,3,52000,10,18,55224,W2,May,South,Vikram
+UPS,Electronics,APC,5,9500,7,18,9987,W1,Jun,North,Neha
